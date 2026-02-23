@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peniel Ladies Retreat</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(to bottom,#fff0f3,#ffffff);
+color:#333;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+position:sticky;
+top:0;
+}
+
+.logo{
+font-family:'Playfair Display', serif;
+font-size:24px;
+font-weight:bold;
+color:#d6336c;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+nav a:hover{
+color:#d6336c;
+}
+
+section{
+background: pink;
+min-height:100vh;
+padding:80px 20px;
+max-width:1000px;
+margin:auto;
+text-align:center;
+}
+
+h1{
+font-family:'Playfair Display', serif;
+font-size:48px;
+margin-bottom:20px;
+}
+
+h2{
+font-family:'Playfair Display', serif;
+margin-bottom:20px;
+font-size:36px;
+}
+
+.hero{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+button{
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:#d6336c;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#b02558;
+}
+
+
+/* HOST SECTION STYLE */
+.host-container{
+display:flex;
+align-items:center;
+gap:30px;
+text-align:left;
+}
+
+.host-img{
+width:250px;
+height:300px;
+object-fit:cover;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+transition: transform 0.4s ease;
+}
+
+/* zoom effect */
+.host-img:hover{
+transform:scale(1.05);
+}
+
+.host-text{
+flex:1;
+}
+
+/* mobile responsive */
+@media(max-width:768px){
+
+.host-container{
+flex-direction:column;
+text-align:center;
+}
+
+.host-img{
+width:200px;
+height:250px;
+}
+
+}
+
+
+.card{
+background:white;
+padding:30px;
+margin:15px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+cursor: pointer;
+/* overflow: hidden; */
+}
+
+/* zoom effects on hover (desktop) */
+.card:hover{
+    transform: scale(1.05);
+    /* opacity: 1; */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Tap effects for mobile/ tablet */
+@media (hover: none) and (pointer: coarse){
+    .card:active{
+        transform: scale(1.05);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    }
+}
+
+input, textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #ddd;
+}
+
+form{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+max-width:500px;
+margin:auto;
+}
+
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+   ========================= */
+
+@media (max-width: 1024px){
+
+header{
+padding:15px 30px;
+}
+
+section{
+padding:60px 20px;
+}
+
+h1{
+font-size:38px;
+}
+
+h2{
+font-size:30px;
+}
+
+}
+
+/* PHONE VIEW */
+@media (max-width: 768px){
+
+/* Header */
+header{
+flex-direction:column;
+gap:10px;
+padding:15px;
+}
+
+.logo{
+font-size:20px;
+text-align:center;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+nav a{
+margin:8px;
+font-size:14px;
+}
+
+/* Sections */
+section{
+padding:50px 15px;
+min-height:auto;
+}
+
+/* Text */
+h1{
+font-size:30px;
+}
+
+h2{
+font-size:26px;
+}
+
+/* Buttons */
+button{
+width:100%;
+padding:14px;
+}
+
+/* Cards */
+.card{
+margin:10px 0;
+padding:20px;
+}
+
+/* Form */
+form{
+padding:20px;
+}
+
+/* Host section */
+.host-container{
+flex-direction:column;
+text-align:center;
+}
+
+.host-img{
+width:180px;
+height:220px;
+}
+
+/* Hero section */
+.hero{
+padding-top:40px;
+}
+
+}
+
+/* VERY SMALL PHONES */
+@media (max-width: 480px){
+
+
+h1{
+font-size:26px;
+}
+
+h2{
+font-size:22px;
+}
+
+.logo{
+font-size:18px;
+}
+
+nav a{
+font-size:13px;
+}
+
+}
+
+/* footer */
+footer{
+background:#111;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<!-- =======HTML CODES======= -->
+<body>
+<!-- header -->
+<header>
+
+<div class="logo">Peniel Ladies Retreat</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#program">Program</a>
+<a href="#register">Register</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<br>
+
+<!-- HOME -->
+<section id="home" class="hero">
+
+<h1>Peniel Ladies Retreat 2026</h1>
+
+<p>
+A sacred gathering where women encounter God, experience healing, and discover purpose.
+</p>
+
+<br>
+
+<a href="#register">
+<button>Register Now</button>
+</a>
+
+</section>
+
+<br>
+
+<!-- ABOUT -->
+<section id="about">
+
+<h2>About The Retreat</h2>
+
+<b>THEME:</b> The Almighty God.
+
+<p>Peniel Ladies Retreat is a retreat for ladies both married and single.</p>
+What to expect (water fast, prayer sessions, worship, transformation). what to bring for the Retreat (Mats or duvet , Bible, journal and vision board or book ).
+
+</section>
+
+<br>
+
+<!-- HOST SECTION -->
+<section id="host">
+
+<h2>Meet The Host</h2>
+
+<div class="host-container">
+
+<img src="./pst edith waya pic.jpeg" alt="PST Edith Waya" class="host-img">
+
+<div class="host-text">
+
+<h3>PST Edith Waya</h3>
+
+<p>
+Pastor Edith Waya is a devoted servant of God with a deep passion for seeing women grow spiritually,
+experience healing, and walk in their divine purpose. Through the Peniel Ladies Retreat, she creates
+a sacred atmosphere for women to encounter God personally and experience transformation.
+</p>
+
+<p>
+Her ministry is marked by prayer, prophetic insight, and a heart committed to raising strong,
+purpose-driven women.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<br>
+
+<!-- PROGRAM -->
+<section id="program">
+
+<h2>Program Highlights</h2>
+
+<div class="card">Arrival Of Guests</div>
+
+<div class="card">Welcoming Address</div>
+
+<div class="card">Worship & Praise Sessions</div>
+
+<div class="card">Testimonies</div>
+
+<div class="card">Prayer Sessions</div>
+
+<div class="card">Peniel Moments (Personal Encounter with God)</div>
+
+</section>
+
+<br>
+
+<!-- REGISTER -->
+<section id="register">
+
+<h2>Register Now</h2>
+
+<form action="https://formspree.io/f/xqedgbnk" method="POST">
+
+<input name="name" placeholder="Full Name" required>
+
+<input name="email" type="email" placeholder="Email Address" required>
+
+<input name="phone" placeholder="Phone Number" required>
+
+<textarea name="expectations" placeholder="Expectations"></textarea>
+
+<button type="submit">Submit Registration</button>
+
+</form>
+
+</section>
+
+<br>
+
+<!-- CONTACT -->
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>Email: <a href="Gmail">penielretreat20@gmail.com</a> </p>
+
+<p>Phone: +234 816 543 5860</p>
+
+</section>
+
+<br>
+
+<footer>
+
+© 2026 Peniel Ladies Retreat. All Rights Reserved.
+
+</footer>
+
+</body>
+</html>
